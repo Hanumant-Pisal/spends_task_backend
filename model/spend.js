@@ -23,10 +23,10 @@ const spend = new mongoose.Schema({
         
     },
 
-    // Date:{
-    //     type:String,
-    //     required:true
-    // }
+    Date:{
+        type:String,
+        required:true
+    }
         
 },{timestamps:true});
 

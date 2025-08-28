@@ -3,7 +3,7 @@ const spendsData =  require("../model/spend")
 
 router.post("/add-spends", async (req, resp) => {
   try {
-    const { Title, Amount, Category} = req.body;
+    const { Title, Amount, Category,Date} = req.body;
 
     if (!Title === String) {
       resp.status(400).json({ message: "title must be a String" });
@@ -31,6 +31,7 @@ router.post("/add-spends", async (req, resp) => {
       Title: Title,
       Amount: Amount,
       Category: Category,
+      Date:Date
     });
 
     await newSpend.save();
