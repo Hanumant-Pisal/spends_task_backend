@@ -1,4 +1,5 @@
 const express = require("express");
+const cors = require('cors')
 
 const Spends = require("./route/spend");
 
@@ -7,6 +8,8 @@ require("./database/db");
 
 const app = express();
 const port = process.env.PORT;
+
+app.use(cors())
 
 app.use(express.json());
 
